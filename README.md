@@ -2,6 +2,8 @@
 
 Collaborative meeting coordination for reusable groups and standalone meetings.
 
+![Meeting Planner in the browser](docs/preview.jpg)
+
 ## Product contract
 
 - People can join through an invite as guests; creating an account is optional.
@@ -47,7 +49,7 @@ The demo still feeds deterministic route-cost fixtures into the same optimizer t
 
 ## Relationship to Event Workboard
 
-`expo/events` remains a private local-first event workboard with explicit snapshot sharing. Meeting Planner is the collaborative scheduler. Any interoperability between them should stay explicit and bounded rather than turning either app into a hidden dependency of the other.
+The separate Event Workboard app remains a private local-first event workboard with explicit snapshot sharing. Meeting Planner is the collaborative scheduler. Any interoperability between them should stay explicit and bounded rather than turning either app into a hidden dependency of the other.
 
 ## Next integration slices
 
@@ -56,8 +58,10 @@ The demo still feeds deterministic route-cost fixtures into the same optimizer t
 3. Notification adapter that derives reminders from confirmed dates, bring responsibilities, and carpool state.
 4. Calendar adapter for free/busy input and confirmed-event export without making an external calendar authoritative.
 
-## Local checks
+## Development
 
 ```sh
-bun run verify
+bun install
+bun run start   # Expo development server
+bun run verify  # tests, type check and web build
 ```

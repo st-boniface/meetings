@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "@example-apps/expo-meetings",
+      "name": "meetings",
       "dependencies": {
         "expo": "~57.0.20",
         "expo-router": "~57.0.19",
